@@ -9,3 +9,11 @@ Commit changes to code and assets separately and give suitable descriptions on w
 
 Make extra commits for re-organizing the projects (for example moving assets into a sub-folder when you decide they are in need of grouping)
 
+
+## Project structure
+
+Within the `Assets` folder there should be one for the jam code and stuff so the rest would be free for imported asset packages.
+
+Each contributor should have their own playground scene to work in (which doesn't need to be committed into git!).
+
+All content should be prefabbed as much as possible so the actual game scene is build up fromn prefabbed building blocks.
